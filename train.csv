@@ -1,0 +1,25 @@
+team,message
+Billing,charged twice for subscription payment
+Billing,refund my duplicate charge
+Billing,invoice amount is wrong
+Billing,card payment failed
+Billing,need a refund for my subscription
+Billing,duplicate invoice charged twice
+Billing,billing error on my card
+Billing,cancel subscription and refund payment
+Access,reset my password
+Access,login code expired
+Access,account locked after login
+Access,cannot sign in to account
+Access,password reset link expired
+Access,verification code missing
+Access,unlock my account
+Access,login failed after password reset
+Technical,app crashes on startup
+Technical,upload failed with error
+Technical,screen freezes after update
+Technical,download is slow
+Technical,blank screen on startup
+Technical,file upload freezes
+Technical,app crashes during download
+Technical,update causes blank screen
